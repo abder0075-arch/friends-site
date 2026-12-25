@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FRIENDS, bot Discord : XP, jeux, social et utilitaires</title>
+  <meta name="description" content="FRIENDS est un bot Discord avec 19 commandes : XP et activité vocale, jeux, profils, réputation, sondages, rappels et plus.">
+  <link rel="canonical" href="https://VOTRE-PSEUDO.github.io/friends-site/">
+  <meta property="og:title" content="FRIENDS, le bot Discord">
+  <meta property="og:description" content="19 commandes pour animer votre serveur Discord.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://VOTRE-PSEUDO.github.io/friends-site/">
+  <meta name="theme-color" content="#070918">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="#accueil" class="logo">FRIENDS</a>
+  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav class="menu">
+    <a href="#fonctionnalites">Fonctionnalités</a>
+    <a href="#commandes">Commandes</a>
+    <a href="#pourquoi">Pourquoi FRIENDS</a>
+    <a href="#" class="btn small" data-invite>Ajouter à Discord</a>
+  </nav>
+</header>
+
+<main>
+  <section id="accueil" class="hero">
+    <p class="badge">Bot Discord · 19 commandes</p>
+    <h1>FRIENDS</h1>
+    <p class="lead">Le compagnon de votre serveur : suivez l'activité, jouez ensemble et rapprochez votre communauté.</p>
+    <div class="actions">
+      <a href="#" class="btn" data-invite>Ajouter à Discord</a>
+      <a href="#commandes" class="btn ghost">Voir les commandes</a>
+      <a href="#" class="btn ghost" data-support hidden>Serveur de support</a>
+    </div>
+  </section>
+
+  <section id="fonctionnalites" class="section">
+    <h2>Tout pour animer votre serveur</h2>
+    <div class="grid">
+      <article class="card reveal"><span class="icon">📈</span><h3>XP et activité</h3><p>Suivez la progression des membres et leur présence en vocal, avec des classements.</p></article>
+      <article class="card reveal"><span class="icon">🎲</span><h3>Jeux et divertissement</h3><p>Dés, duels, roulette, blagues et tirages au sort pour créer de bons moments.</p></article>
+      <article class="card reveal"><span class="icon">🤝</span><h3>Social</h3><p>Profils, réputation, anniversaires et sondages pour mieux se connaître.</p></article>
+      <article class="card reveal"><span class="icon">🛠️</span><h3>Utilitaires</h3><p>Rappels, nettoyage de messages et test de réactivité du bot.</p></article>
+    </div>
+  </section>
+
+  <section id="commandes" class="section">
+    <h2>Les 19 commandes</h2>
+    <div class="filters">
+      <button class="active" data-filter="all">Toutes</button>
+      <button data-filter="xp">XP</button>
+      <button data-filter="jeux">Jeux</button>
+      <button data-filter="social">Social</button>
+      <button data-filter="util">Utilitaires</button>
+    </div>
+    <div class="grid commands">
+      <article class="card" data-cat="xp"><code>/rank</code><p>Consultez votre niveau et votre XP.</p></article>
+      <article class="card" data-cat="xp"><code>/leaderboard</code><p>Découvrez le classement XP du serveur.</p></article>
+      <article class="card" data-cat="xp"><code>/vocal</code><p>Consultez votre activité vocale.</p></article>
+      <article class="card" data-cat="xp"><code>/vocaltop</code><p>Voyez les membres les plus actifs en vocal.</p></article>
+
+      <article class="card" data-cat="jeux"><code>/8ball</code><p>Posez une question à la boule magique.</p></article>
+      <article class="card" data-cat="jeux"><code>/roulette</code><p>Tentez votre chance à la roulette.</p></article>
+      <article class="card" data-cat="jeux"><code>/pileouface</code><p>Lancez une pièce : pile ou face ?</p></article>
+      <article class="card" data-cat="jeux"><code>/de</code><p>Lancez un dé.</p></article>
+      <article class="card" data-cat="jeux"><code>/duel</code><p>Défiez un autre membre.</p></article>
+      <article class="card" data-cat="jeux"><code>/blague</code><p>Affichez une blague.</p></article>
+      <article class="card" data-cat="jeux"><code>/tirage</code><p>Effectuez un tirage au sort.</p></article>
+
+      <article class="card" data-cat="social"><code>/profil</code><p>Affichez le profil d'un membre.</p></article>
+      <article class="card" data-cat="social"><code>/reputation</code><p>Donnez de la réputation à un membre.</p></article>
+      <article class="card" data-cat="social"><code>/topreputation</code><p>Consultez le classement de réputation.</p></article>
+      <article class="card" data-cat="social"><code>/anniversaire</code><p>Gérez les anniversaires des membres.</p></article>
+      <article class="card" data-cat="social"><code>/sondage</code><p>Créez un sondage et recueillez les avis.</p></article>
+
+      <article class="card" data-cat="util"><code>/rappel</code><p>Programmez un rappel.</p></article>
+      <article class="card" data-cat="util"><code>/clear</code><p>Supprimez des messages dans un salon.</p></article>
+      <article class="card" data-cat="util"><code>/ping</code><p>Vérifiez que le bot répond.</p></article>
+    </div>
+  </section>
+
+  <section id="pourquoi" class="section">
+    <h2>Pourquoi choisir FRIENDS ?</h2>
+    <div class="grid">
+      <article class="card reveal"><h3>Tout-en-un</h3><p>XP, jeux, social et utilitaires réunis dans un seul bot.</p></article>
+      <article class="card reveal"><h3>Simple à utiliser</h3><p>Tapez « / » dans Discord et choisissez votre commande.</p></article>
+      <article class="card reveal"><h3>Pensé pour la communauté</h3><p>Classements, réputation et anniversaires donnent des occasions d'échanger.</p></article>
+    </div>
+  </section>
+
+  <section class="cta reveal">
+    <h2>Invitez FRIENDS chez vous</h2>
+    <a href="#" class="btn" data-invite>Ajouter à Discord</a>
+  </section>
+</main>
+
+<footer>
+  <strong class="logo">FRIENDS</strong>
+  <p><a href="#fonctionnalites">Fonctionnalités</a> · <a href="#commandes">Commandes</a> · <a href="#" data-support hidden>Support</a></p>
+  <p>© <span id="year"></span> FRIENDS. Projet indépendant, non affilié à Discord Inc.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
