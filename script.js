@@ -1,8 +1,9 @@
+
 // ===== VOS RÉGLAGES =====
 const CONFIG = {
-  clientId: "",      // Application ID de votre bot, entre les guillemets
-  permissions: "93184", // voir salons, écrire, intégrer des liens, lire l'historique, gérer les messages
-  supportUrl: ""     // ex : "https://discord.gg/xxxx" (vide = bouton caché)
+  clientId: "1583921818966949981",
+  permissions: "93184",
+  supportUrl: ""
 };
 // ========================
 
@@ -29,9 +30,11 @@ if (CONFIG.supportUrl) {
 // Menu mobile
 const burger = document.querySelector(".burger");
 const menu = document.querySelector(".menu");
+
 burger.addEventListener("click", () => {
   burger.setAttribute("aria-expanded", menu.classList.toggle("open"));
 });
+
 menu.addEventListener("click", e => {
   if (e.target.tagName === "A") {
     menu.classList.remove("open");
@@ -41,8 +44,10 @@ menu.addEventListener("click", e => {
 
 // Filtres des commandes
 const filters = document.querySelectorAll("[data-filter]");
+
 filters.forEach(button => button.addEventListener("click", () => {
   filters.forEach(b => b.classList.toggle("active", b === button));
+
   document.querySelectorAll("[data-cat]").forEach(card => {
     card.hidden = button.dataset.filter !== "all" && card.dataset.cat !== button.dataset.filter;
   });
@@ -51,6 +56,7 @@ filters.forEach(button => button.addEventListener("click", () => {
 // Apparition au défilement
 if ("IntersectionObserver" in window) {
   document.documentElement.classList.add("js");
+
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
@@ -59,7 +65,9 @@ if ("IntersectionObserver" in window) {
       }
     });
   });
+
   document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
 }
 
+// Année automatique
 document.getElementById("year").textContent = new Date().getFullYear();
